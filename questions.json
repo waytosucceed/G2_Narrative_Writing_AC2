@@ -1,0 +1,202 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "What did the fairies teach Lily?",
+    "options": [
+      "How to build a treehouse",
+      "How to take care of the magical garden",
+      "How to fly like a fairy"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "What problem did the fairies face?",
+    "options": [
+      "A strong wind might destroy their garden",
+      "A giant bird tried to eat the flowers",
+      "The fairies forgot where they kept their magic dust"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "What did Lily do to save the garden?",
+    "options": [
+      "She built a fence using big leaves and small twigs",
+      "She asked a wizard to stop the wind",
+      "She covered the flowers with her hands"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Which word from the story is an adjective?",
+    "options": [
+      "Fairies",
+      "Magical",
+      "Water"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Which word from the story is a noun?",
+    "options": [
+      "Sing",
+      "Sparkling",
+      "Garden"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "What is a narrative story?",
+    "options": [
+      "A story that gives facts and information",
+      "A story that tells about events in order",
+      "A story with only pictures and no words"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "What should a narrative story include?",
+    "options": [
+      "A list of facts",
+      "A problem and solution",
+      "Only one sentence"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "What is the setting of a story?",
+    "options": [
+      "Where and when the story takes place",
+      "The action in the story",
+      "The lesson of the story"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "What is a character in a story?",
+    "options": [
+      "A type of food",
+      "A place where the story happens",
+      "A person, animal, or thing in a story"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Which sentence is a good way to start a narrative?",
+    "options": [
+      "One day, Mia found a secret door in her backyard.",
+      "Trees have green leaves and give us oxygen.",
+      "Today is a sunny day, and I like ice cream."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "Which sentence is from a narrative story?",
+    "options": [
+      "The sun is a big ball of fire in the sky.",
+      "One morning, Mia woke up to find a talking cat sitting on her bed.",
+      "Water is very important for living things."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "Which sentence sounds like part of a story?",
+    "options": [
+      "The little boy ran outside and saw a rainbow appear in the sky.",
+      "A rainbow is made when sunlight passes through raindrops.",
+      "The colours of a rainbow are red, orange, yellow, green, blue, indigo, and violet."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "Which sentence belongs in a narrative?",
+    "options": [
+      "The rabbit looked around and saw a big hole in the ground.",
+      "There are many different kinds of rabbits.",
+      "Rabbits eat carrots and grass."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "Choose the sentence that tells a story.",
+    "options": [
+      "The sun gives us light and heat.",
+      "Stars are big balls of gas in the sky.",
+      "Emma loves to read books about space."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Which sentence is a narrative sentence?",
+    "options": [
+      "The cat jumped onto the windowsill and watched the birds outside.",
+      "Cats have sharp claws and soft fur.",
+      "Some cats like to sleep all day."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "Pick the sentence that could be in a story.",
+    "options": [
+      "There are many types of trees around the world.",
+      "Trees give us oxygen to breathe.",
+      "The old tree whispered in the wind as the little girl sat beneath it."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "Which sentence is from a narrative story?",
+    "options": [
+      "A strong wind blew, and Lucy held on to her hat as she ran.",
+      "Wind is caused by changes in air pressure.",
+      "Some places have more wind than others."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "Which sentence is part of a narrative story?",
+    "options": [
+      "The baby bird chirped loudly as it waited for its mother.",
+      "Birds have feathers and lay eggs.",
+      "Some birds can fly long distances."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "Choose the sentence that tells a story.",
+    "options": [
+      "Soccer is played with a ball and two goals.",
+      "Jake picked up his soccer ball and ran to the field.",
+      "Many people enjoy watching soccer games."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "Which sentence belongs in a narrative?",
+    "options": [
+      "The golden fish \"Poppy\" jumped out of the water, making a splash.",
+      "Fish live in water and breathe through gills.",
+      "Some fish are very colourful."
+    ],
+    "correct": 0
+  }
+]
